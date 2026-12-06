@@ -1,11 +1,7 @@
 {
  "user": "MEERAN2314",
- "total": 1432,
+ "total": 1484,
  "days": [
-  {
-   "date": "2025-12-06",
-   "count": 0
-  },
   {
    "date": "2025-12-07",
    "count": 0
@@ -1460,12 +1456,16 @@
   },
   {
    "date": "2026-12-05",
-   "count": 11
+   "count": 36
+  },
+  {
+   "date": "2026-12-06",
+   "count": 27
   }
  ],
  "repos": [],
  "all_branch": {
-  "total": 1302,
+  "total": 1354,
   "extra_total": 329,
   "branches": 267,
   "repos": [
@@ -1519,10 +1519,6 @@
    "Zynstack-Technologies/zynstack-website"
   ],
   "days": [
-   {
-    "date": "2025-12-06",
-    "count": 0
-   },
    {
     "date": "2025-12-07",
     "count": 0
@@ -2977,14 +2973,14 @@
    },
    {
     "date": "2026-12-05",
+    "count": 52
+   },
+   {
+    "date": "2026-12-06",
     "count": 0
    }
   ],
   "extra_days": [
-   {
-    "date": "2025-12-06",
-    "count": 0
-   },
    {
     "date": "2025-12-07",
     "count": 0
@@ -4439,6 +4435,10 @@
    },
    {
     "date": "2026-12-05",
+    "count": 0
+   },
+   {
+    "date": "2026-12-06",
     "count": 0
    }
   ]
