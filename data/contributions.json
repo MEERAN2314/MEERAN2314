@@ -1,11 +1,7 @@
 {
  "user": "MEERAN2314",
- "total": 1739,
+ "total": 1743,
  "days": [
-  {
-   "date": "2025-12-23",
-   "count": 2
-  },
   {
    "date": "2025-12-24",
    "count": 1
@@ -1460,14 +1456,18 @@
   },
   {
    "date": "2026-12-22",
-   "count": 1
+   "count": 4
+  },
+  {
+   "date": "2026-12-23",
+   "count": 3
   }
  ],
  "repos": [],
  "all_branch": {
-  "total": 985,
-  "extra_total": 216,
-  "branches": 209,
+  "total": 995,
+  "extra_total": 250,
+  "branches": 205,
   "repos": [
    "A1R0NHZ/Pentagon",
    "A1R0NHZ/Shankar",
@@ -1485,14 +1485,9 @@
    "FuzeApps/qdq-legacy-apps",
    "MEERAN2314/aaqib-solutions",
    "MEERAN2314/ai-posture-analysis",
-   "MEERAN2314/ai-website-analyzer",
-   "MEERAN2314/campus-hiring"
+   "MEERAN2314/ai-website-analyzer"
   ],
   "days": [
-   {
-    "date": "2025-12-23",
-    "count": 0
-   },
    {
     "date": "2025-12-24",
     "count": 0
@@ -1559,11 +1554,11 @@
    },
    {
     "date": "2026-01-09",
-    "count": 18
+    "count": 0
    },
    {
     "date": "2026-01-10",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2026-01-11",
@@ -1687,7 +1682,7 @@
    },
    {
     "date": "2026-02-10",
-    "count": 7
+    "count": 1
    },
    {
     "date": "2026-02-11",
@@ -2947,14 +2942,14 @@
    },
    {
     "date": "2026-12-22",
+    "count": 36
+   },
+   {
+    "date": "2026-12-23",
     "count": 0
    }
   ],
   "extra_days": [
-   {
-    "date": "2025-12-23",
-    "count": 0
-   },
    {
     "date": "2025-12-24",
     "count": 0
@@ -3021,11 +3016,11 @@
    },
    {
     "date": "2026-01-09",
-    "count": 18
+    "count": 0
    },
    {
     "date": "2026-01-10",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2026-01-11",
@@ -3145,11 +3140,11 @@
    },
    {
     "date": "2026-02-09",
-    "count": 1
+    "count": 18
    },
    {
     "date": "2026-02-10",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-02-11",
@@ -4409,6 +4404,10 @@
    },
    {
     "date": "2026-12-22",
+    "count": 36
+   },
+   {
+    "date": "2026-12-23",
     "count": 0
    }
   ]
