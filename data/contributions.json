@@ -1,11 +1,7 @@
 {
  "user": "MEERAN2314",
- "total": 1899,
+ "total": 1906,
  "days": [
-  {
-   "date": "2025-12-26",
-   "count": 2
-  },
   {
    "date": "2025-12-27",
    "count": 0
@@ -1460,14 +1456,18 @@
   },
   {
    "date": "2026-12-25",
-   "count": 157
+   "count": 163
+  },
+  {
+   "date": "2026-12-26",
+   "count": 3
   }
  ],
  "repos": [],
  "all_branch": {
-  "total": 961,
-  "extra_total": 223,
-  "branches": 199,
+  "total": 933,
+  "extra_total": 200,
+  "branches": 200,
   "repos": [
    "A1R0NHZ/Pentagon",
    "A1R0NHZ/Shankar",
@@ -1480,15 +1480,9 @@
    "FuzeApps/fuze-moonmind-backend",
    "FuzeApps/fuze-qdq-app",
    "FuzeApps/fuze-video",
-   "FuzeApps/maximus-v2",
-   "FuzeApps/poc-chat-workout",
-   "FuzeApps/qdq-legacy-apps"
+   "FuzeApps/maximus-v2"
   ],
   "days": [
-   {
-    "date": "2025-12-26",
-    "count": 0
-   },
    {
     "date": "2025-12-27",
     "count": 0
@@ -1847,7 +1841,7 @@
    },
    {
     "date": "2026-03-26",
-    "count": 5
+    "count": 0
    },
    {
     "date": "2026-03-27",
@@ -2915,7 +2909,7 @@
    },
    {
     "date": "2026-12-18",
-    "count": 10
+    "count": 0
    },
    {
     "date": "2026-12-19",
@@ -2927,11 +2921,11 @@
    },
    {
     "date": "2026-12-21",
-    "count": 9
+    "count": 1
    },
    {
     "date": "2026-12-22",
-    "count": 15
+    "count": 14
    },
    {
     "date": "2026-12-23",
@@ -2939,18 +2933,18 @@
    },
    {
     "date": "2026-12-24",
-    "count": 10
+    "count": 3
    },
    {
     "date": "2026-12-25",
-    "count": 0
+    "count": 1
+   },
+   {
+    "date": "2026-12-26",
+    "count": 2
    }
   ],
   "extra_days": [
-   {
-    "date": "2025-12-26",
-    "count": 0
-   },
    {
     "date": "2025-12-27",
     "count": 0
@@ -4377,7 +4371,7 @@
    },
    {
     "date": "2026-12-18",
-    "count": 10
+    "count": 0
    },
    {
     "date": "2026-12-19",
@@ -4389,11 +4383,11 @@
    },
    {
     "date": "2026-12-21",
-    "count": 8
+    "count": 0
    },
    {
     "date": "2026-12-22",
-    "count": 15
+    "count": 14
    },
    {
     "date": "2026-12-23",
@@ -4401,11 +4395,15 @@
    },
    {
     "date": "2026-12-24",
-    "count": 10
+    "count": 3
    },
    {
     "date": "2026-12-25",
-    "count": 0
+    "count": 1
+   },
+   {
+    "date": "2026-12-26",
+    "count": 2
    }
   ]
  }
